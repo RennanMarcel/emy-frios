@@ -111,6 +111,8 @@ h1,h2,h3,h4{font-family:var(--font-h);line-height:1.15;margin:0 0 .5em;color:var
 .card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
 .card__img{height:150px;display:grid;place-items:center;position:relative}
 .card__img svg{width:118px;height:118px;filter:drop-shadow(0 8px 10px rgba(0,0,0,.15))}
+.card__img--foto{padding:0;overflow:hidden}
+.card__img--foto .card__foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .card__cat{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.92);color:var(--navy);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:.3em .7em;border-radius:999px}
 .card__tag{position:absolute;top:12px;right:12px;background:var(--red);color:#fff;font-size:.7rem;font-weight:800;padding:.3em .7em;border-radius:999px}
 .card__body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}

@@ -17,24 +17,28 @@
 
   // Catálogo de exemplo: ajustar com o mix real da Emy Frios
   const PRODUTOS = [
-    { id: "mussarela", nome: "Queijo Mussarela", cat: "queijos", desc: "Peça ou fatiada. A estrela das pizzas e lanches.", arte: "queijo", un: ["kg", "peça"], tag: "Pizzarias" },
-    { id: "prato", nome: "Queijo Prato", cat: "queijos", desc: "Derrete fácil, ideal para sanduíches e gratinados.", arte: "queijo", un: ["kg", "peça"] },
-    { id: "coalho", nome: "Queijo Coalho", cat: "queijos", desc: "Em barra ou espeto. Clássico do Nordeste.", arte: "queijoBranco", un: ["kg", "pacote"] },
-    { id: "provolone", nome: "Queijo Provolone", cat: "queijos", desc: "Sabor marcante para pizzas, petiscos e tábuas.", arte: "queijo", un: ["kg", "peça"] },
-    { id: "parmesao", nome: "Queijo Parmesão", cat: "queijos", desc: "Peça ou ralado, para finalizar pratos e massas.", arte: "queijo", un: ["kg", "pacote"] },
-    { id: "cheddar", nome: "Cheddar fatiado", cat: "queijos", desc: "Para hambúrgueres e lanches de lanchonete.", arte: "cheddar", un: ["kg", "pacote"] },
-    { id: "presunto", nome: "Presunto cozido", cat: "presuntos", desc: "Peça ou fatiado, para pizzas, misto e salgados.", arte: "presunto", un: ["kg", "peça"], tag: "Lanches" },
-    { id: "apresuntado", nome: "Apresuntado", cat: "presuntos", desc: "Ótimo custo-benefício para a produção do dia a dia.", arte: "presunto", un: ["kg", "peça"] },
-    { id: "peru", nome: "Peito de peru", cat: "presuntos", desc: "Opção leve para lanches naturais e cafés.", arte: "peru", un: ["kg", "peça"] },
-    { id: "lombo", nome: "Lombo canadense", cat: "presuntos", desc: "Fatiado fino, para pizzas especiais e tábuas.", arte: "presunto", un: ["kg", "peça"] },
-    { id: "calabresa", nome: "Linguiça calabresa", cat: "embutidos", desc: "A base da pizza de calabresa e de muitos petiscos.", arte: "calabresa", un: ["kg", "pacote"], tag: "Pizzarias" },
-    { id: "pepperoni", nome: "Pepperoni", cat: "embutidos", desc: "Fatiado, levemente picante, para pizzas.", arte: "salame", un: ["kg", "pacote"] },
-    { id: "salame", nome: "Salame", cat: "embutidos", desc: "Para tábuas de frios, entradas e sanduíches.", arte: "salame", un: ["kg", "peça"] },
-    { id: "mortadela", nome: "Mortadela", cat: "embutidos", desc: "Peça ou fatiada, campeã de vendas em padarias.", arte: "mortadela", un: ["kg", "peça"] },
-    { id: "salsicha", nome: "Salsicha", cat: "embutidos", desc: "Para cachorro-quente e preparos de lanchonete.", arte: "calabresa", un: ["kg", "pacote"] },
-    { id: "bacon", nome: "Bacon", cat: "defumados", desc: "Manta, fatiado ou em cubos, para lanches e pratos.", arte: "bacon", un: ["kg", "pacote"] },
-    { id: "requeijao", nome: "Requeijão culinário", cat: "cremosos", desc: "Bisnaga ou balde, para borda e cobertura de pizza.", arte: "cremoso", un: ["unid.", "caixa"], tag: "Bordas" },
-    { id: "cheddarCremoso", nome: "Cheddar cremoso", cat: "cremosos", desc: "Bisnaga para lanches, batatas e porções.", arte: "cremosoCheddar", un: ["unid.", "caixa"] },
+    { id: "mussarela", nome: "Queijo Mussarela Davaca", cat: "queijos", desc: "Peça inteira. A estrela das pizzas e lanches.", arte: "queijo", un: ["kg",  "peça"], tag: "Pizzarias", foto: "assets/produtos/mussarela-davaca.jpg" },
+    { id: "mussarelaSoberano", nome: "Queijo Mussarela Soberano", cat: "queijos", desc: "Peça inteira, ótima para fatiar, gratinar e rechear.", arte: "queijo", un: ["kg",  "peça"], foto: "assets/produtos/mussarela-soberano.jpg" },
+    { id: "prato", nome: "Queijo Prato Las Tres Niñas", cat: "queijos", desc: "Derrete fácil, ideal para sanduíches e gratinados.", arte: "queijo", un: ["kg",  "peça"], foto: "assets/produtos/prato-las-tres-ninas.jpg" },
+    { id: "coalho", nome: "Queijo Coalho", cat: "queijos", desc: "Em barra ou espeto. Clássico do Nordeste.", arte: "queijoBranco", un: ["kg",  "pacote"] },
+    { id: "provolone", nome: "Queijo Provolone Opa", cat: "queijos", desc: "Fresco e defumado. Sabor marcante para pizzas e petiscos.", arte: "queijo", un: ["kg",  "peça"], foto: "assets/produtos/provolone-opa.jpg" },
+    { id: "ricota", nome: "Ricota fresca Garanhuns", cat: "queijos", desc: "Leve e macia, para recheios, tortas e pratos leves.", arte: "queijoBranco", un: ["kg",  "unid."], foto: "assets/produtos/ricota-garanhuns.jpg" },
+    { id: "parmesao", nome: "Queijo Parmesão", cat: "queijos", desc: "Peça ou ralado, para finalizar pratos e massas.", arte: "queijo", un: ["kg",  "pacote"] },
+    { id: "cheddar", nome: "Cheddar fatiado", cat: "queijos", desc: "Para hambúrgueres e lanches de lanchonete.", arte: "cheddar", un: ["kg",  "pacote"] },
+    { id: "presunto", nome: "Presunto cozido", cat: "presuntos", desc: "Peça ou fatiado, para pizzas, misto e salgados.", arte: "presunto", un: ["kg",  "peça"], tag: "Lanches" },
+    { id: "apresuntado", nome: "Apresuntado", cat: "presuntos", desc: "Ótimo custo-benefício para a produção do dia a dia.", arte: "presunto", un: ["kg",  "peça"] },
+    { id: "peru", nome: "Peito de peru", cat: "presuntos", desc: "Opção leve para lanches naturais e cafés.", arte: "peru", un: ["kg",  "peça"] },
+    { id: "lombo", nome: "Lombo canadense", cat: "presuntos", desc: "Fatiado fino, para pizzas especiais e tábuas.", arte: "presunto", un: ["kg",  "peça"] },
+    { id: "calabresa", nome: "Linguiça calabresa Friella", cat: "embutidos", desc: "Cozida e defumada. A base da pizza de calabresa e de petiscos.", arte: "calabresa", un: ["kg",  "pacote"], tag: "Pizzarias", foto: "assets/produtos/calabresa-friella.jpg" },
+    { id: "calabresaNobre", nome: "Linguiça calabresa Nobre", cat: "embutidos", desc: "Cozida e defumada, ideal para fatiar. Pacote de 2,5 kg.", arte: "calabresa", un: ["kg",  "pacote"], foto: "assets/produtos/calabresa-nobre.jpg" },
+    { id: "pepperoni", nome: "Pepperoni", cat: "embutidos", desc: "Fatiado, levemente picante, para pizzas.", arte: "salame", un: ["kg",  "pacote"] },
+    { id: "salame", nome: "Salame", cat: "embutidos", desc: "Para tábuas de frios, entradas e sanduíches.", arte: "salame", un: ["kg",  "peça"] },
+    { id: "mortadela", nome: "Mortadela", cat: "embutidos", desc: "Peça ou fatiada, campeã de vendas em padarias.", arte: "mortadela", un: ["kg",  "peça"] },
+    { id: "salsicha", nome: "Salsicha", cat: "embutidos", desc: "Para cachorro-quente e preparos de lanchonete.", arte: "calabresa", un: ["kg",  "pacote"] },
+    { id: "bacon", nome: "Bacon inteiro Sadia", cat: "defumados", desc: "Manta defumada para lanches, porções e pratos.", arte: "bacon", un: ["kg",  "pacote"], foto: "assets/produtos/bacon-sadia.jpg" },
+    { id: "baconFriella", nome: "Bacon com pele Friella", cat: "defumados", desc: "Defumado, com pele. Ideal para feijoadas e caldos.", arte: "bacon", un: ["kg",  "pacote"], foto: "assets/produtos/bacon-friella.jpg" },
+    { id: "requeijao", nome: "Requeijão culinário Latpassos", cat: "cremosos", desc: "Linha profissional, bisnaga de 1,5 kg para borda e cobertura.", arte: "cremoso", un: ["unid.",  "caixa"], tag: "Bordas", foto: "assets/produtos/requeijao-latpassos.jpg" },
+    { id: "cheddarCremoso", nome: "Cheddar cremoso", cat: "cremosos", desc: "Bisnaga para lanches, batatas e porções.", arte: "cremosoCheddar", un: ["unid.",  "caixa"] },
   ];
 
   const CIDADES = [
@@ -110,7 +114,7 @@
     grid.innerHTML = lista.map((p) => {
       const cat = CATEGORIAS.find((c) => c.id === p.cat).nome;
       return `<article class="card" data-id="${p.id}">
-        <div class="card__img bg-${p.cat}">${ARTES[p.arte]}<span class="card__cat">${cat}</span>${p.tag ? `<span class="card__tag">${p.tag}</span>` : ""}</div>
+        <div class="card__img bg-${p.cat}${p.foto ? " card__img--foto" : ""}">${p.foto ? `<img class="card__foto" src="${p.foto}" alt="${p.nome}" loading="lazy">` : ARTES[p.arte]}<span class="card__cat">${cat}</span>${p.tag ? `<span class="card__tag">${p.tag}</span>` : ""}</div>
         <div class="card__body">
           <h3>${p.nome}</h3>
           <p class="card__desc">${p.desc}</p>
