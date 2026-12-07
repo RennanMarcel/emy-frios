@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Emy Frios">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d3d8f"/>
+      <stop offset="1" stop-color="#0b1f55"/>
+    </linearGradient>
+    <linearGradient id="cheese" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd84a"/>
+      <stop offset="1" stop-color="#f2a900"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="url(#ring)"/>
+  <circle cx="100" cy="100" r="86" fill="#fff"/>
+  <circle cx="100" cy="100" r="80" fill="none" stroke="#0b1f55" stroke-width="2"/>
+  <!-- queijo -->
+  <g transform="translate(62 28)">
+    <path d="M0 30 L44 6 L76 22 L76 40 L0 40 Z" fill="url(#cheese)" stroke="#c98500" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M0 30 L76 22" stroke="#c98500" stroke-width="2"/>
+    <circle cx="18" cy="34" r="3.2" fill="#e09a00"/>
+    <circle cx="40" cy="31" r="4" fill="#e09a00"/>
+    <circle cx="62" cy="33" r="3" fill="#e09a00"/>
+    <circle cx="44" cy="17" r="2.6" fill="#e09a00"/>
+  </g>
+  <text x="100" y="112" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-style="italic" font-size="50" fill="#0b1f55" letter-spacing="-1">EMY</text>
+  <path d="M50 124 H150" stroke="#f2a900" stroke-width="3" stroke-linecap="round"/>
+  <text x="100" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#0b1f55" letter-spacing="7">FRIOS</text>
+  <text x="100" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="7" fill="#1d3d8f" textLength="108" lengthAdjust="spacingAndGlyphs">QUALIDADE QUE VOCÊ CONFIA</text>
+</svg>
