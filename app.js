@@ -3,7 +3,7 @@
   "use strict";
 
   /* ---------- Configuração ---------- */
-  const WHATSAPP = "5581995432299"; // (81) 99543-2299
+  const WHATSAPP = "5581994757661"; // (81) 99475-7661
   const STORAGE_KEY = "emyfrios.pedido.v1";
 
   const CATEGORIAS = [
